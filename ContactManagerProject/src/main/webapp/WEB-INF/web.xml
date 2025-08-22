@@ -1,0 +1,45 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+  <servlet>
+    <servlet-name>ContactManagerServlet</servlet-name>
+    <servlet-class>com.example.contact.ContactManagerServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ContactManagerServlet</servlet-name>
+    <url-pattern>/ContactManagerServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddContactServlet</servlet-name>
+    <servlet-class>com.example.contact.AddContactServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddContactServlet</servlet-name>
+    <url-pattern>/AddContactServlet</url-pattern>
+  </servlet-mapping>
+<servlet>
+  <servlet-name>EditContactServlet</servlet-name>
+  <servlet-class>com.example.contact.EditContactServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>EditContactServlet</servlet-name>
+  <url-pattern>/EditContactServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>UpdateContactServlet</servlet-name>
+  <servlet-class>com.example.contact.UpdateContactServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>UpdateContactServlet</servlet-name>
+  <url-pattern>/UpdateContactServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+  <servlet-name>DeleteContactServlet</servlet-name>
+  <servlet-class>com.example.contact.DeleteContactServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+  <servlet-name>DeleteContactServlet</servlet-name>
+  <url-pattern>/DeleteContactServlet</url-pattern>
+</servlet-mapping>
+</web-app>

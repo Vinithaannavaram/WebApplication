@@ -1,0 +1,21 @@
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee" version="5.0">
+  
+  <servlet>
+    <servlet-name>ContactManagerServlet</servlet-name>
+    <servlet-class>com.example.contact.ContactManagerServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ContactManagerServlet</servlet-name>
+    <url-pattern>/ContactManagerServlet</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>AddContactServlet</servlet-name>
+    <servlet-class>com.example.contact.AddContactServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>AddContactServlet</servlet-name>
+    <url-pattern>/AddContactServlet</url-pattern>
+  </servlet-mapping>
+
+</web-app>
